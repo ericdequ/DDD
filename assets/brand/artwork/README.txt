@@ -1,0 +1,1 @@
+DDD homepage hero is a text-free web-optimized image. Add the headline in HTML. The social cover uses the actual DDD mark and is 1200 by 630 pixels. Avatar is square and keeps the mark inside a circular crop. Use wordmark-dark-bg on dark surfaces and wordmark-light-bg on light surfaces.

@@ -1,0 +1,14 @@
+:root {
+  --ddd-ink: #102021;
+  --ddd-slate: #233739;
+  --ddd-paper: #F5F3EA;
+  --ddd-white: #FBFAF4;
+  --ddd-pine: #295B46;
+  --ddd-lime: #C7F36B;
+  --ddd-text: #142525;
+  --ddd-muted: #526460;
+  --ddd-border: #CBD3C7;
+  --ddd-font-ui: Lato, system-ui, sans-serif;
+  --ddd-font-editorial: "DejaVu Serif", Georgia, serif;
+  --ddd-font-meta: ui-monospace, monospace;
+}

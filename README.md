@@ -1,5 +1,12 @@
-# DDD
+# DDD · Democratic Drug Discovery
 
+![DDD wordmark](assets/brand/logos/ddd-wordmark-light-bg.svg)
+
+**Research worth building on.** DDD is an early-stage concept for a curated library of open AI and quantum research resources, starting with medicine.
+
+[Brand assets](assets/brand/) · [Brand guide](assets/brand/logos/README.md) · [Visual identity board](assets/brand/DDD-brand-board.png)
+
+## Original project notes
 
 A Democratic Drug discovery platform 
 
@@ -30,4 +37,4 @@ kinda like google sheets
 The good stuff should be shared
 
 
-can fund projects, that are converted to quail tokens to run quantum simulations for medical research 
+can fund projects, that are converted to quail tokens to run quantum simulations for medical research
