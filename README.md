@@ -17,3 +17,17 @@ a place where you can use quail to run real quantum computations for medicine dr
 
 
 think github, but for medical research and joint quanutm research efforts. 
+
+
+Project research based ui 
+- kinda like github 
+- open source medical data 
+
+
+kinda like google sheets
+- for quantum compute
+
+The good stuff should be shared
+
+
+can fund projects, that are converted to quail tokens to run quantum simulations for medical research 
