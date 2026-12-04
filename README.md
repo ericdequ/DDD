@@ -14,3 +14,6 @@ build off of quail, where we are pulling quantum research but pull drug discover
 in future there should be a federated compute section 
 
 a place where you can use quail to run real quantum computations for medicine drug discovery materials and share the research!
+
+
+think github, but for medical research and joint quanutm research efforts. 
